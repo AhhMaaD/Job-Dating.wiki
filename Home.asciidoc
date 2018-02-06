@@ -4,3 +4,6 @@ utile pour les RH, organiser et présenter des profils pendant rénine ou job da
  Uploader un CV (pdf).
  Afficher un CV dans un profile (toutes les données sont dynamiques).
  Afficher toutes les profiles
+
+
+Ionoc3 , angular 5
